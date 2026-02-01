@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightgrey;
+    margin: 20px;
+}
+
+header {
+    text-align: center;
+    background-color: white;
+    padding: 10px;
+    border: 2px solid black;
+    margin-bottom: 20px;
+}
+
+#controls {
+    background-color: white;
+    padding: 15px;
+    border: 1px solid gray;
+    margin-bottom: 20px;
+}
+
+#productContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.product-card {
+    background-color: white;
+    border: 1px solid black;
+    width: 200px;
+    padding: 10px;
+    text-align: center;
+}
+
+.price {
+    color: green;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+.category-tag {
+    font-style: italic;
+    color: gray;
+    font-size: 0.9em;
+}
+
+.rating {
+    color: orange;
+}

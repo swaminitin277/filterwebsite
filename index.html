@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Simple Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to My Shop</h1>
+        <p>This is a list of all my products.</p>
+    </header>
+
+    <div id="controls">
+        <label>Filter by Category:</label>
+        <select id="categoryFilter">
+            <option value="all">Show All</option>
+            <option value="Electronics">Electronics</option>
+            <option value="Fashion">Fashion</option>
+            <option value="Home">Home</option>
+            <option value="Books">Books</option>
+        </select>
+
+        <label>Sort by:</label>
+        <select id="sortFilter">
+            <option value="name-asc">Name (A-Z)</option>
+            <option value="name-desc">Name (Z-A)</option>
+            <option value="price-asc">Price (Low to High)</option>
+            <option value="price-desc">Price (High to Low)</option>
+            <option value="rating-desc">Rating (High to Low)</option>
+        </select>
+    </div>
+
+    <div id="productContainer">
+        <!-- The products will appear here -->
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
